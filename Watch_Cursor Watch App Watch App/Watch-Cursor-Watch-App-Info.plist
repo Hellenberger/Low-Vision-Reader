@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSExtension</key>
+	<dict>
+		<key>NSExtensionPointIdentifier</key>
+		<string>com.apple.watchkit</string>
+	</dict>
+	<key>Application-Identifier</key>
+	<string>S4D83HCYW4.com.browser.viewer.Low-Vision-Reader.watchkitapp</string>
+	<key>WKMainStoryboardName</key>
+	<string>Interface</string>
+	<key>WKWatchKitApp</key>
+	<true/>
+</dict>
+</plist>

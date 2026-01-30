@@ -1,0 +1,807 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" colorMatched="YES" initialViewController="Fhj-dZ-ES2">
+    <device id="retina6_1" orientation="landscape" appearance="dark"/>
+    <accessibilityOverrides isEnabled="YES" buttonShapes="YES" increaseContrast="YES"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Image references" minToolsVersion="12.0"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Browser View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController restorationIdentifier="BrowserViewController" storyboardIdentifier="BrowserViewController" autoresizesArchivedViewToFullSize="NO" automaticallyAdjustsScrollViewInsets="NO" modalPresentationStyle="currentContext" keyboardType="off" id="BYZ-38-t0r" customClass="BrowserViewController" customModule="Low_Vision_Reader" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="ti3-YV-Gpt"/>
+                        <viewControllerLayoutGuide type="bottom" id="Sya-9g-CE6"/>
+                    </layoutGuides>
+                    <view key="view" autoresizesSubviews="NO" opaque="NO" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="jNj-To-jdz">
+                        <rect key="frame" x="0.0" y="0.0" width="896" height="414"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillProportionally" alignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="kXU-3Z-eXY">
+                                <rect key="frame" x="93" y="317" width="260" height="50"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" id="ppz-as-W8a">
+                                        <rect key="frame" x="0.0" y="8" width="57" height="34"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" image="play.square.fill" catalog="system"/>
+                                        <connections>
+                                            <action selector="ytPlayButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="ar2-T4-1Pb"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" id="9th-Uv-wxt">
+                                        <rect key="frame" x="57" y="8" width="63.5" height="34"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" image="pause.rectangle.fill" catalog="system"/>
+                                        <connections>
+                                            <action selector="ytPauseButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="dpi-qw-ukO"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" layoutMarginsFollowReadableWidth="YES" selected="YES" contentHorizontalAlignment="leading" contentVerticalAlignment="center" adjustsImageWhenHighlighted="NO" adjustsImageWhenDisabled="NO" lineBreakMode="middleTruncation" pointerInteraction="YES" id="e5h-IK-uK6">
+                                        <rect key="frame" x="120.5" y="10.5" width="139.5" height="29"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" title="Start Voice Search">
+                                            <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </state>
+                                        <state key="selected">
+                                            <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </state>
+                                        <state key="highlighted">
+                                            <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </state>
+                                        <connections>
+                                            <action selector="voiceSearchButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Nn5-SE-zJy"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillProportionally" alignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="LRL-o3-OBH">
+                                <rect key="frame" x="438" y="317" width="258" height="50"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" id="rFT-Ve-zXc">
+                                        <rect key="frame" x="0.0" y="8" width="56.5" height="34"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" image="play.square.fill" catalog="system"/>
+                                        <connections>
+                                            <action selector="ytPlayButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="1yd-Dk-Dhc"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" id="yHk-MP-tLS">
+                                        <rect key="frame" x="56.5" y="8" width="63" height="34"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" image="pause.rectangle.fill" catalog="system"/>
+                                        <connections>
+                                            <action selector="ytPauseButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="AK1-De-4LE"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" layoutMarginsFollowReadableWidth="YES" selected="YES" contentHorizontalAlignment="leading" contentVerticalAlignment="center" adjustsImageWhenHighlighted="NO" adjustsImageWhenDisabled="NO" lineBreakMode="middleTruncation" pointerInteraction="YES" id="Ik7-Y3-eFr">
+                                        <rect key="frame" x="119.5" y="10.5" width="138.5" height="29"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" title="Start Voice Search">
+                                            <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </state>
+                                        <state key="highlighted">
+                                            <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </state>
+                                        <connections>
+                                            <action selector="voiceSearchButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="vsf-h7-tvD"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleAspectFit" distribution="fillProportionally" alignment="center" spacing="-10" translatesAutoresizingMaskIntoConstraints="NO" id="qcA-du-1Wv">
+                                <rect key="frame" x="68" y="34" width="310" height="36"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" pointerInteraction="YES" changesSelectionAsPrimaryAction="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3J1-EF-cFt">
+                                        <rect key="frame" x="0.0" y="1" width="101.5" height="34.5"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Options" cornerStyle="dynamic">
+                                            <color key="baseForegroundColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="menuOptions:" destination="BYZ-38-t0r" eventType="touchUpInside" id="HOl-0B-M0H"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" id="NW4-2b-yOA" userLabel="youTube">
+                                        <rect key="frame" x="91.5" y="4" width="121.5" height="28"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" image="yt_logo_rgb_light" imagePadding="0.0" buttonSize="mini">
+                                            <preferredSymbolConfiguration key="preferredSymbolConfigurationForImage" scale="small"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="loadYouTube:" destination="BYZ-38-t0r" eventType="touchUpInside" id="O5d-kL-8Sk"/>
+                                            <action selector="loadyouTube:" destination="BYZ-38-t0r" eventType="touchUpInside" id="FSX-IB-USC"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" id="Qew-Tu-c8E" userLabel="Back">
+                                        <rect key="frame" x="203" y="4" width="34.5" height="28"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" imagePadding="0.0" buttonSize="small">
+                                            <imageReference key="image" image="chevron.backward" catalog="system" symbolScale="small"/>
+                                            <color key="baseForegroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="goBack:" destination="BYZ-38-t0r" eventType="touchUpInside" id="htU-u9-Lxq"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" id="1dg-4z-94Z" userLabel="Forward">
+                                        <rect key="frame" x="227.5" y="4" width="34.5" height="28"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" imagePadding="0.0" buttonSize="small">
+                                            <imageReference key="image" image="chevron.right" catalog="system" symbolScale="small"/>
+                                            <color key="baseForegroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="goForward:" destination="BYZ-38-t0r" eventType="touchUpInside" id="sLa-9f-wWX"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" id="JaR-bx-O9r" userLabel="Refresh">
+                                        <rect key="frame" x="252" y="4" width="39" height="28"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" imagePadding="0.0" buttonSize="small">
+                                            <imageReference key="image" image="arrow.clockwise" catalog="system" symbolScale="small"/>
+                                            <color key="baseForegroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="reloadPage:" destination="BYZ-38-t0r" eventType="touchUpInside" id="g5t-kj-M5d"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" id="LQa-iz-niA" userLabel="Stop">
+                                        <rect key="frame" x="281" y="4" width="29" height="28"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" imagePadding="0.0" buttonSize="small">
+                                            <imageReference key="image" image="xmark" catalog="system" symbolScale="small"/>
+                                            <color key="baseForegroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="stopLoading:" destination="BYZ-38-t0r" eventType="touchUpInside" id="daL-B2-etm"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleAspectFit" distribution="fillProportionally" alignment="center" spacing="-10" translatesAutoresizingMaskIntoConstraints="NO" id="Mn1-kt-iLP">
+                                <rect key="frame" x="412" y="34" width="310" height="36"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" pointerInteraction="YES" changesSelectionAsPrimaryAction="YES" translatesAutoresizingMaskIntoConstraints="NO" id="fGz-h9-CwP">
+                                        <rect key="frame" x="0.0" y="1" width="101.5" height="34.5"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Options" cornerStyle="dynamic">
+                                            <color key="baseForegroundColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="menuOptions:" destination="BYZ-38-t0r" eventType="touchUpInside" id="EKN-GB-DVZ"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" id="hfw-5h-Mn6" userLabel="youTube">
+                                        <rect key="frame" x="91.5" y="4" width="121.5" height="28"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" image="yt_logo_rgb_light" imagePadding="0.0" buttonSize="mini">
+                                            <preferredSymbolConfiguration key="preferredSymbolConfigurationForImage" scale="small"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="loadYouTube:" destination="BYZ-38-t0r" eventType="touchUpInside" id="nWG-Nc-lZC"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" id="Ok4-b1-ne4" userLabel="Back">
+                                        <rect key="frame" x="203" y="4" width="34.5" height="28"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" imagePadding="0.0" buttonSize="small">
+                                            <imageReference key="image" image="chevron.backward" catalog="system" symbolScale="small"/>
+                                            <color key="baseForegroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="goBack:" destination="BYZ-38-t0r" eventType="touchUpInside" id="9zD-pg-5eE"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" id="CVL-Y9-8OF" userLabel="Forward">
+                                        <rect key="frame" x="227.5" y="4" width="34.5" height="28"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" imagePadding="0.0" buttonSize="small">
+                                            <imageReference key="image" image="chevron.right" catalog="system" symbolScale="small"/>
+                                            <color key="baseForegroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="goForward:" destination="BYZ-38-t0r" eventType="touchUpInside" id="1rA-82-GTy"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" id="mz0-cC-lwY" userLabel="Refresh">
+                                        <rect key="frame" x="252" y="4" width="39" height="28"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" imagePadding="0.0" buttonSize="small">
+                                            <imageReference key="image" image="arrow.clockwise" catalog="system" symbolScale="small"/>
+                                            <color key="baseForegroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="reloadPage:" destination="BYZ-38-t0r" eventType="touchUpInside" id="tt6-Ui-HvD"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleAspectFit" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" id="lvK-et-DrL" userLabel="Stop">
+                                        <rect key="frame" x="281" y="4" width="29" height="28"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" imagePadding="0.0" buttonSize="small">
+                                            <imageReference key="image" image="xmark" catalog="system" symbolScale="small"/>
+                                            <color key="baseForegroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="stopLoading:" destination="BYZ-38-t0r" eventType="touchUpInside" id="6Oj-zZ-17e"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="nJF-7y-rjg">
+                                <rect key="frame" x="121" y="78" width="654" height="197"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <accessibility key="accessibilityConfiguration">
+                            <bool key="isElement" value="YES"/>
+                        </accessibility>
+                        <constraints>
+                            <constraint firstItem="qcA-du-1Wv" firstAttribute="centerX" secondItem="kXU-3Z-eXY" secondAttribute="centerX" id="08B-ja-IcS"/>
+                            <constraint firstItem="Mn1-kt-iLP" firstAttribute="leading" secondItem="qcA-du-1Wv" secondAttribute="trailing" constant="34" id="4Xs-EL-fSw"/>
+                            <constraint firstItem="Mn1-kt-iLP" firstAttribute="centerX" secondItem="LRL-o3-OBH" secondAttribute="centerX" id="4l8-tb-CZR"/>
+                            <constraint firstItem="qcA-du-1Wv" firstAttribute="top" secondItem="ti3-YV-Gpt" secondAttribute="bottom" constant="34" id="7Om-hT-IQj"/>
+                            <constraint firstItem="kXU-3Z-eXY" firstAttribute="top" secondItem="LRL-o3-OBH" secondAttribute="top" id="8zt-YV-lCj"/>
+                            <constraint firstItem="Sya-9g-CE6" firstAttribute="top" secondItem="kXU-3Z-eXY" secondAttribute="bottom" constant="47" id="Fju-1L-yDf"/>
+                            <constraint firstItem="qcA-du-1Wv" firstAttribute="top" secondItem="Mn1-kt-iLP" secondAttribute="top" id="ice-nb-ADZ"/>
+                            <constraint firstItem="qcA-du-1Wv" firstAttribute="leading" secondItem="jNj-To-jdz" secondAttribute="leadingMargin" constant="48" id="ij9-bL-NYg"/>
+                        </constraints>
+                    </view>
+                    <extendedEdge key="edgesForExtendedLayout"/>
+                    <toolbarItems/>
+                    <navigationItem key="navigationItem" id="DE6-be-hwv"/>
+                    <nil key="simulatedTopBarMetrics"/>
+                    <nil key="simulatedBottomBarMetrics"/>
+                    <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+                    <size key="freeformSize" width="896" height="414"/>
+                    <connections>
+                        <outlet property="leftBackButton" destination="Qew-Tu-c8E" id="toQ-Af-ETR"/>
+                        <outlet property="leftForwardButton" destination="1dg-4z-94Z" id="fWo-oD-aaj"/>
+                        <outlet property="leftMenuButton" destination="3J1-EF-cFt" id="cFs-lY-hmy"/>
+                        <outlet property="leftPauseButton" destination="9th-Uv-wxt" id="xLD-R0-Hpg"/>
+                        <outlet property="leftPlayButton" destination="ppz-as-W8a" id="gFv-Rr-qwo"/>
+                        <outlet property="leftReloadButton" destination="JaR-bx-O9r" id="Jde-wJ-2Ow"/>
+                        <outlet property="leftStopButton" destination="LQa-iz-niA" id="H6k-9b-HxZ"/>
+                        <outlet property="leftYouTubeButton" destination="NW4-2b-yOA" id="JgE-cN-Une"/>
+                        <outlet property="lowerLeftStackView" destination="kXU-3Z-eXY" id="zxf-qY-Bwh"/>
+                        <outlet property="lowerRightStackView" destination="LRL-o3-OBH" id="hLZ-bj-S2n"/>
+                        <outlet property="rightBackButton" destination="Ok4-b1-ne4" id="jXi-5y-0vg"/>
+                        <outlet property="rightForwardButton" destination="CVL-Y9-8OF" id="0GN-tW-vrj"/>
+                        <outlet property="rightMenuButton" destination="fGz-h9-CwP" id="DLt-eW-I8w"/>
+                        <outlet property="rightPauseButton" destination="yHk-MP-tLS" id="ef5-xa-p33"/>
+                        <outlet property="rightPlayButton" destination="rFT-Ve-zXc" id="MMV-dN-6ra"/>
+                        <outlet property="rightReloadButton" destination="mz0-cC-lwY" id="wZG-vM-9h3"/>
+                        <outlet property="rightStopButton" destination="lvK-et-DrL" id="SDi-lS-bvH"/>
+                        <outlet property="rightYouTubeButton" destination="hfw-5h-Mn6" id="LL6-T8-fYr"/>
+                        <outlet property="searchButtonView" destination="jNj-To-jdz" id="T3j-qN-iHY"/>
+                        <outlet property="upperLeftStackView" destination="qcA-du-1Wv" id="m5O-yL-Pnk"/>
+                        <outlet property="upperRightStackView" destination="Mn1-kt-iLP" id="t7t-zl-hu9"/>
+                        <outlet property="voiceSearchButton" destination="e5h-IK-uK6" id="bPq-2Z-Vmg"/>
+                        <outlet property="voiceSearchButtonRight" destination="Ik7-Y3-eFr" id="PVg-OT-9Ne"/>
+                        <outlet property="webView" destination="nJF-7y-rjg" id="XWh-t1-EAe"/>
+                        <segue destination="Fhj-dZ-ES2" kind="modal" identifier="toCamera" id="8dx-2s-7fM"/>
+                        <segue destination="skK-at-2Oi" kind="modal" identifier="toAmslerViewController" id="oSu-H5-Xg6"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2240.625" y="-917.39130434782612"/>
+        </scene>
+        <!--CameraViewController-->
+        <scene sceneID="i32-eG-VWm">
+            <objects>
+                <viewController storyboardIdentifier="Camera" autoresizesArchivedViewToFullSize="NO" title="CameraViewController" automaticallyAdjustsScrollViewInsets="NO" modalTransitionStyle="crossDissolve" modalPresentationStyle="fullScreen" keyboardType="off" id="Fhj-dZ-ES2" customClass="CameraViewController" customModule="Low_Vision_Reader" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="gxS-1D-avU"/>
+                        <viewControllerLayoutGuide type="bottom" id="E3e-RZ-yVb"/>
+                    </layoutGuides>
+                    <view key="view" opaque="NO" clipsSubviews="YES" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="1dA-cn-c3Q">
+                        <rect key="frame" x="0.0" y="0.0" width="896" height="414"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view alpha="0.80000000000000004" contentMode="scaleAspectFit" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="KBA-B3-d6W">
+                                <rect key="frame" x="159.99999999996885" y="231.99999999995498" width="260" height="124.9999999999709"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <subviews>
+                                    <toolbar clearsContextBeforeDrawing="NO" alpha="0.80000000000000004" contentMode="scaleToFill" fixedFrame="YES" insetsLayoutMarginsFromSafeArea="NO" barStyle="black" translatesAutoresizingMaskIntoConstraints="NO" id="57C-Lp-Kux">
+                                        <rect key="frame" x="13" y="82" width="232" height="44"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <items>
+                                            <barButtonItem style="plain" id="hWr-zl-XTw">
+                                                <stepper key="customView" clipsSubviews="YES" alpha="0.89999997615814209" contentMode="scaleAspectFit" horizontalHuggingPriority="750" verticalHuggingPriority="750" insetsLayoutMarginsFromSafeArea="NO" highlighted="YES" contentHorizontalAlignment="left" contentVerticalAlignment="center" continuous="NO" autorepeat="NO" wraps="YES" value="2" minimumValue="1" maximumValue="7" id="FM0-7a-8o5">
+                                                    <rect key="frame" x="20" y="6" width="94" height="32"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                    <color key="tintColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                    <connections>
+                                                        <action selector="zoomFactorSwitch:" destination="Fhj-dZ-ES2" eventType="valueChanged" id="jhH-t2-fI2"/>
+                                                    </connections>
+                                                </stepper>
+                                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            </barButtonItem>
+                                            <barButtonItem style="plain" id="tDD-4y-hJe">
+                                                <slider key="customView" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" value="0.5" minValue="0.0" maxValue="1" id="FA9-gW-hw3">
+                                                    <rect key="frame" x="114" y="5" width="96" height="34"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                    <color key="minimumTrackTintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                    <color key="maximumTrackTintColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                    <color key="thumbTintColor" name="AccentColor"/>
+                                                    <connections>
+                                                        <action selector="changeTorchLevel:" destination="Fhj-dZ-ES2" eventType="valueChanged" id="0Tv-Ii-YTf"/>
+                                                    </connections>
+                                                </slider>
+                                            </barButtonItem>
+                                            <barButtonItem width="180" style="plain" systemItem="flexibleSpace" id="Sfe-bV-19Z">
+                                                <color key="tintColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            </barButtonItem>
+                                        </items>
+                                        <color key="barTintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <toolbarAppearance key="standardAppearance"/>
+                                        <toolbarAppearance key="compactAppearance" backgroundEffect="systemThinMaterial"/>
+                                    </toolbar>
+                                    <slider opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" value="0.5" minValue="0.001" maxValue="1" translatesAutoresizingMaskIntoConstraints="NO" id="OLV-cY-jcD">
+                                        <rect key="frame" x="80" y="47" width="120" height="32"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="minimumTrackTintColor" systemColor="tintColor"/>
+                                        <color key="maximumTrackTintColor" systemColor="systemYellowColor"/>
+                                        <color key="thumbTintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <connections>
+                                            <action selector="exposureSliderValueChanged:" destination="Fhj-dZ-ES2" eventType="valueChanged" id="Bvu-bz-ppV"/>
+                                        </connections>
+                                    </slider>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <color key="tintColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </view>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" pointerInteraction="YES" changesSelectionAsPrimaryAction="YES" translatesAutoresizingMaskIntoConstraints="NO" id="4fj-5i-5Hi">
+                                <rect key="frame" x="96" y="8" width="200" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Options" cornerStyle="dynamic">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="12"/>
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="menuOptions:" destination="Fhj-dZ-ES2" eventType="touchUpInside" id="ab4-tA-Xgx"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="9Ex-60-Xdq">
+                                <rect key="frame" x="356" y="11" width="75" height="29"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Freeze">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="12"/>
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="freezeImage:" destination="Fhj-dZ-ES2" eventType="touchUpInside" id="xGg-AX-hTk"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" pointerInteraction="YES" changesSelectionAsPrimaryAction="YES" translatesAutoresizingMaskIntoConstraints="NO" id="iSO-SQ-R9u">
+                                <rect key="frame" x="448" y="8" width="200" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Options" cornerStyle="dynamic">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="12"/>
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="menuOptions:" destination="Fhj-dZ-ES2" eventType="touchUpInside" id="7s2-vF-4CQ"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Sxs-O7-iqN">
+                                <rect key="frame" x="704" y="11" width="75" height="29"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Freeze">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="12"/>
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="freezeImage:" destination="Fhj-dZ-ES2" eventType="touchUpInside" id="eAn-ri-lnf"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ijb-z6-PZ6">
+                                <rect key="frame" x="296" y="8" width="53" height="34"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" image="info.bubble" catalog="system">
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="infoButtonLeft:" destination="Fhj-dZ-ES2" eventType="touchUpInside" id="Dhg-gb-nHI"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="yMw-AC-gZN">
+                                <rect key="frame" x="646" y="8" width="53" height="34"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" image="info.bubble" catalog="system">
+                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="infoButtonRight:" destination="Fhj-dZ-ES2" eventType="touchUpInside" id="Dhq-Th-6hK"/>
+                                </connections>
+                            </button>
+                            <view alpha="0.80000000000000004" contentMode="scaleAspectFit" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Wjw-MA-nSZ">
+                                <rect key="frame" x="486.99999999990519" y="231.99999999995498" width="260" height="124.9999999999709"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <subviews>
+                                    <toolbar clearsContextBeforeDrawing="NO" alpha="0.80000000000000004" contentMode="scaleToFill" fixedFrame="YES" barStyle="black" translatesAutoresizingMaskIntoConstraints="NO" id="GBj-u8-ecD" userLabel="ToolbarRight">
+                                        <rect key="frame" x="13" y="80" width="232" height="44"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <items>
+                                            <barButtonItem style="plain" id="kPb-iZ-2y7">
+                                                <stepper key="customView" clipsSubviews="YES" alpha="0.89999997615814209" contentMode="scaleAspectFit" horizontalHuggingPriority="750" verticalHuggingPriority="750" insetsLayoutMarginsFromSafeArea="NO" highlighted="YES" contentHorizontalAlignment="right" contentVerticalAlignment="center" continuous="NO" autorepeat="NO" wraps="YES" value="2" minimumValue="1" maximumValue="7" id="AtI-Uq-Pcx">
+                                                    <rect key="frame" x="20" y="6" width="94" height="32"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                                                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                    <color key="tintColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                    <connections>
+                                                        <action selector="zoomFactorSwitchRight:" destination="Fhj-dZ-ES2" eventType="valueChanged" id="e1S-CS-0hE"/>
+                                                    </connections>
+                                                </stepper>
+                                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            </barButtonItem>
+                                            <barButtonItem style="plain" id="7Rz-lJ-V0t">
+                                                <slider key="customView" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" value="0.5" minValue="0.0" maxValue="1" id="2t0-DB-AK9">
+                                                    <rect key="frame" x="114" y="5" width="96" height="34"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                    <color key="minimumTrackTintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                    <color key="maximumTrackTintColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                    <color key="thumbTintColor" name="AccentColor"/>
+                                                    <connections>
+                                                        <action selector="changeTorchLevel:" destination="Fhj-dZ-ES2" eventType="valueChanged" id="evU-23-aCI"/>
+                                                    </connections>
+                                                </slider>
+                                            </barButtonItem>
+                                            <barButtonItem width="180" style="plain" systemItem="flexibleSpace" id="wCp-LM-fLq"/>
+                                        </items>
+                                        <color key="barTintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <toolbarAppearance key="standardAppearance"/>
+                                        <toolbarAppearance key="compactAppearance" backgroundEffect="systemThinMaterial"/>
+                                    </toolbar>
+                                    <slider opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" value="0.5" minValue="0.001" maxValue="1" translatesAutoresizingMaskIntoConstraints="NO" id="LQh-8w-aEc">
+                                        <rect key="frame" x="80" y="47" width="120" height="31"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="minimumTrackTintColor" systemColor="tintColor"/>
+                                        <color key="maximumTrackTintColor" systemColor="systemYellowColor"/>
+                                        <color key="thumbTintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <connections>
+                                            <action selector="exposureSliderValueChanged:" destination="Fhj-dZ-ES2" eventType="valueChanged" id="BFt-3m-yot"/>
+                                        </connections>
+                                    </slider>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <color key="tintColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                    <toolbarItems/>
+                    <navigationItem key="navigationItem" id="8My-6n-mFg"/>
+                    <simulatedToolbarMetrics key="simulatedBottomBarMetrics"/>
+                    <size key="freeformSize" width="896" height="414"/>
+                    <connections>
+                        <outlet property="LowerToolbarRight" destination="GBj-u8-ecD" id="03a-ja-nxQ"/>
+                        <outlet property="exposureTargetBiasSliderLeft" destination="OLV-cY-jcD" id="6ok-h1-Ij5"/>
+                        <outlet property="exposureTargetBiasSliderRight" destination="LQh-8w-aEc" id="9SE-ZP-kDf"/>
+                        <outlet property="freezeLeft" destination="9Ex-60-Xdq" id="QBD-GS-yw4"/>
+                        <outlet property="freezeRight" destination="Sxs-O7-iqN" id="uey-B0-u6a"/>
+                        <outlet property="infoBubbleLeft" destination="ijb-z6-PZ6" id="14T-L3-hnT"/>
+                        <outlet property="infoBubbleRight" destination="yMw-AC-gZN" id="Frd-dB-QgM"/>
+                        <outlet property="lowerButtonView" destination="KBA-B3-d6W" id="c4y-8j-Yvw"/>
+                        <outlet property="lowerRightButtonView" destination="Wjw-MA-nSZ" id="ED3-cl-EG1"/>
+                        <outlet property="lowerToolbar" destination="57C-Lp-Kux" id="m7v-zD-9Fo"/>
+                        <outlet property="mainView" destination="1dA-cn-c3Q" id="evO-Mp-n34"/>
+                        <outlet property="menuOptionsLeft" destination="4fj-5i-5Hi" id="KZ2-Fs-0Ty"/>
+                        <outlet property="menuOptionsRight" destination="iSO-SQ-R9u" id="xhm-l5-0u6"/>
+                        <outlet property="torchLevelLeft" destination="FA9-gW-hw3" id="nEl-6B-k1f"/>
+                        <outlet property="torchLevelRight" destination="2t0-DB-AK9" id="ojF-UA-zPS"/>
+                        <outlet property="zoomFactorSwitch" destination="FM0-7a-8o5" id="TeG-0M-skY"/>
+                        <outlet property="zoomFactorSwitchRight" destination="AtI-Uq-Pcx" id="f7Y-nC-vN5"/>
+                        <segue destination="BYZ-38-t0r" kind="modal" identifier="BrowserSegue" id="JIS-qI-Lb2"/>
+                        <segue destination="skK-at-2Oi" kind="modal" identifier="toAmslerViewController" id="mZq-Sa-W8S"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="kLO-jK-kPx" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2219" y="488"/>
+        </scene>
+        <!--AmslerViewController-->
+        <scene sceneID="run-0U-ZSt">
+            <objects>
+                <viewController storyboardIdentifier="AmslerViewController" title="AmslerViewController" keyboardType="off" id="skK-at-2Oi" userLabel="AmslerViewController" customClass="AmslerViewController" customModule="Low_Vision_Reader" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="SRm-ep-6Uc"/>
+                        <viewControllerLayoutGuide type="bottom" id="VAC-2s-VXu"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="DS6-at-Wg9">
+                        <rect key="frame" x="0.0" y="0.0" width="896" height="414"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="X96-dW-yyB">
+                                <rect key="frame" x="456" y="-1" width="448" height="414"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="7bv-VB-fM9">
+                                        <rect key="frame" x="121" y="107" width="200" height="200"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                    </imageView>
+                                    <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" pointerInteraction="YES" changesSelectionAsPrimaryAction="YES" translatesAutoresizingMaskIntoConstraints="NO" id="8fs-uV-Hnn">
+                                        <rect key="frame" x="124" y="15" width="200" height="35"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Options" cornerStyle="dynamic">
+                                            <fontDescription key="titleFontDescription" type="system" pointSize="12"/>
+                                            <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="menuOptions:" destination="skK-at-2Oi" eventType="touchUpInside" id="9Ol-HB-YgY"/>
+                                        </connections>
+                                    </button>
+                                    <segmentedControl opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="17i-7s-zMn">
+                                        <rect key="frame" x="10" y="234" width="103" height="32"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <segments>
+                                            <segment title="Left"/>
+                                            <segment title="Right"/>
+                                        </segments>
+                                        <color key="selectedSegmentTintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <connections>
+                                            <action selector="amslerSegmentRightValueChanged:" destination="skK-at-2Oi" eventType="valueChanged" id="WAL-RL-Dpy"/>
+                                        </connections>
+                                    </segmentedControl>
+                                    <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Ntq-oD-aBC">
+                                        <rect key="frame" x="33" y="273" width="56" height="34"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" image="camera.shutter.button" catalog="system">
+                                            <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="shotAction:" destination="skK-at-2Oi" eventType="touchUpInside" id="9ue-R3-TqB"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" reversesTitleShadowWhenHighlighted="YES" showsTouchWhenHighlighted="YES" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Tca-3Q-Mar">
+                                        <rect key="frame" x="221" y="56" width="85" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Blank Areas">
+                                            <fontDescription key="titleFontDescription" type="system" pointSize="10"/>
+                                            <color key="baseBackgroundColor" red="0.016804177310000001" green="0.19835099580000001" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="BlankAreaCircles:" destination="skK-at-2Oi" eventType="touchUpInside" id="ASZ-HK-hth"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" reversesTitleShadowWhenHighlighted="YES" showsTouchWhenHighlighted="YES" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="VVs-ya-1AI">
+                                        <rect key="frame" x="128" y="56" width="85" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Distortions">
+                                            <fontDescription key="titleFontDescription" type="system" pointSize="9"/>
+                                            <color key="baseBackgroundColor" systemColor="systemOrangeColor"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="DistortionCircles:" destination="skK-at-2Oi" eventType="touchUpInside" id="3oH-bY-LN9"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="AmA-uK-nvr">
+                                        <rect key="frame" x="21" y="107" width="80" height="28"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Delete All">
+                                            <fontDescription key="titleFontDescription" type="system" pointSize="9"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="DeleteAllRight:" destination="skK-at-2Oi" eventType="touchUpInside" id="xBg-du-YEA"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gCR-CA-5LU">
+                                        <rect key="frame" x="21" y="143" width="80" height="28"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Delete Last">
+                                            <fontDescription key="titleFontDescription" type="system" pointSize="9"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="DeleteLastRight:" destination="skK-at-2Oi" eventType="touchUpInside" id="p8s-qJ-Slz"/>
+                                        </connections>
+                                    </button>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Qbc-PC-Dzh">
+                                        <rect key="frame" x="-1" y="2" width="440" height="389"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </view>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </view>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="a8H-Z9-dPR">
+                                <rect key="frame" x="0.0" y="0.0" width="448" height="414"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="zJ9-cg-kMJ">
+                                        <rect key="frame" x="116" y="107" width="200" height="200"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                    </imageView>
+                                    <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" pointerInteraction="YES" changesSelectionAsPrimaryAction="YES" translatesAutoresizingMaskIntoConstraints="NO" id="S0t-NK-Gh3">
+                                        <rect key="frame" x="124" y="15" width="200" height="35"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Options" cornerStyle="dynamic">
+                                            <fontDescription key="titleFontDescription" type="system" pointSize="12"/>
+                                            <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="menuOptions:" destination="skK-at-2Oi" eventType="touchUpInside" id="Bvg-6e-uBO"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" reversesTitleShadowWhenHighlighted="YES" showsTouchWhenHighlighted="YES" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vLJ-Lv-OE6">
+                                        <rect key="frame" x="231" y="56" width="85" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Blank Areas">
+                                            <fontDescription key="titleFontDescription" type="system" pointSize="10"/>
+                                            <color key="baseBackgroundColor" red="0.016804177310000001" green="0.19835099580000001" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="BlankAreaCircles:" destination="skK-at-2Oi" eventType="touchUpInside" id="2Yr-7r-Wkb"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" reversesTitleShadowWhenHighlighted="YES" showsTouchWhenHighlighted="YES" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xF0-at-0gO">
+                                        <rect key="frame" x="139" y="56" width="85" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Distortions">
+                                            <fontDescription key="titleFontDescription" type="system" pointSize="9"/>
+                                            <color key="baseBackgroundColor" systemColor="systemOrangeColor"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="DistortionCircles:" destination="skK-at-2Oi" eventType="touchUpInside" id="fTJ-01-rv5"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="x2H-15-xkF">
+                                        <rect key="frame" x="335" y="143" width="80" height="28"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Delete All">
+                                            <fontDescription key="titleFontDescription" type="system" pointSize="9"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="DeleteAllLeft:" destination="skK-at-2Oi" eventType="touchUpInside" id="JbG-EP-YMa"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" reversesTitleShadowWhenHighlighted="YES" showsTouchWhenHighlighted="YES" lineBreakMode="wordWrap" translatesAutoresizingMaskIntoConstraints="NO" id="HpJ-Kc-REZ">
+                                        <rect key="frame" x="335" y="107" width="80" height="28"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled" title="Delete Last">
+                                            <fontDescription key="titleFontDescription" type="system" pointSize="9"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="DeleteLastLeft:" destination="skK-at-2Oi" eventType="touchUpInside" id="u1S-5i-vbe"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="w3x-43-636">
+                                        <rect key="frame" x="347" y="268" width="56" height="34"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" image="camera.shutter.button" catalog="system">
+                                            <preferredSymbolConfiguration key="preferredSymbolConfigurationForImage"/>
+                                            <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="shotAction:" destination="skK-at-2Oi" eventType="touchUpInside" id="sBe-Tm-5Yq"/>
+                                        </connections>
+                                    </button>
+                                    <segmentedControl opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="lPp-jk-S26" userLabel="Amsler Segment Control Left">
+                                        <rect key="frame" x="324" y="229" width="103" height="32"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <segments>
+                                            <segment title="Left"/>
+                                            <segment title="Right"/>
+                                        </segments>
+                                        <color key="selectedSegmentTintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <connections>
+                                            <action selector="amslerSegmentLeftValueChanged:" destination="skK-at-2Oi" eventType="valueChanged" id="9E8-N4-rfm"/>
+                                        </connections>
+                                    </segmentedControl>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="gSn-J2-tJA">
+                                        <rect key="frame" x="38" y="8" width="402" height="390"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </view>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                    <nil key="simulatedTopBarMetrics"/>
+                    <nil key="simulatedBottomBarMetrics"/>
+                    <size key="freeformSize" width="896" height="414"/>
+                    <connections>
+                        <outlet property="BlackCoverLeft" destination="gSn-J2-tJA" id="RgN-iF-zPh"/>
+                        <outlet property="BlackCoverRight" destination="Qbc-PC-Dzh" id="mCg-kY-A8W"/>
+                        <outlet property="MainAmslerView" destination="DS6-at-Wg9" id="TZW-Xj-ftx"/>
+                        <outlet property="amslerGridLeft" destination="zJ9-cg-kMJ" id="ZvJ-sk-RD1"/>
+                        <outlet property="amslerGridRight" destination="7bv-VB-fM9" id="ZfS-hq-nMZ"/>
+                        <outlet property="amslerSegmentControlLeft" destination="lPp-jk-S26" id="jb7-Mp-K3k"/>
+                        <outlet property="amslerSegmentControlRight" destination="17i-7s-zMn" id="m7Q-gJ-9yc"/>
+                        <outlet property="leftView" destination="a8H-Z9-dPR" id="6eC-mM-tOa"/>
+                        <outlet property="menuOptionsLeft" destination="S0t-NK-Gh3" id="YaF-Ig-R1m"/>
+                        <outlet property="menuOptionsRight" destination="8fs-uV-Hnn" id="dqu-RT-4Xv"/>
+                        <outlet property="rightView" destination="X96-dW-yyB" id="oop-Xq-yor"/>
+                        <outlet property="shutterButton" destination="w3x-43-636" id="WNH-9R-r7e"/>
+                        <outlet property="shutterButtonRight" destination="Ntq-oD-aBC" id="gou-e8-wdE"/>
+                        <segue destination="BYZ-38-t0r" kind="modal" identifier="BrowserSegue" id="iJF-b9-AjO"/>
+                        <segue destination="Fhj-dZ-ES2" kind="modal" identifier="toCamera" id="4T9-ZD-Oei"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="YSu-0P-UMV" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2978.5714285714284" y="-492.75362318840581"/>
+        </scene>
+    </scenes>
+    <inferredMetricsTieBreakers>
+        <segue reference="mZq-Sa-W8S"/>
+        <segue reference="4T9-ZD-Oei"/>
+        <segue reference="iJF-b9-AjO"/>
+    </inferredMetricsTieBreakers>
+    <resources>
+        <image name="arrow.clockwise" catalog="system" width="110" height="128"/>
+        <image name="camera.shutter.button" catalog="system" width="128" height="108"/>
+        <image name="chevron.backward" catalog="system" width="97" height="128"/>
+        <image name="chevron.right" catalog="system" width="97" height="128"/>
+        <image name="info.bubble" catalog="system" width="128" height="110"/>
+        <image name="pause.rectangle.fill" catalog="system" width="128" height="93"/>
+        <image name="play.square.fill" catalog="system" width="128" height="114"/>
+        <image name="xmark" catalog="system" width="128" height="113"/>
+        <image name="yt_logo_rgb_light" width="80" height="18"/>
+        <namedColor name="AccentColor">
+            <color red="0.0" green="0.46000000000000002" blue="0.89000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemOrangeColor">
+            <color red="1" green="0.58431372549019611" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemYellowColor">
+            <color red="1" green="0.80000000000000004" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="tintColor">
+            <color red="0.0" green="0.47843137254901963" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
